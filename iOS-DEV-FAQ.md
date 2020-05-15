@@ -1,6 +1,7 @@
 DEV FAQ aims to give access to decisions that were taken based on best practices inside the project.
 
 ## Modules
+Underneath is listed all main modules that compose the project.
 
 ### DependencyContainer
 
@@ -26,8 +27,19 @@ Shared views that are used across the project.
 ### Features
 The functionalities are within features in order to be arranged by domain.
 
+## Tests
+
 ### GHProjectsTests
 Unit tests
 
 ### GHProjectsUITests
 UI tests
+
+## Code convention
+All style code/name conventions will be managed through Swift Lint.
+
+## Analytics
+
+## Logs
+
+## Remote Config
