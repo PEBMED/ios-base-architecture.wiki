@@ -28,6 +28,7 @@ Shared views that are used across the project.
 The functionalities are within features in order to be arranged by domain.
 
 ## Tests
+We are using XCTest framework to write unit tests and KIF Framework to test our UI.
 
 ### GHProjectsTests
 Unit tests
@@ -41,5 +42,6 @@ All style code/name conventions will be managed through Swift Lint.
 ## Analytics
 
 ## Logs
+ - Crashlytics
 
 ## Remote Config
