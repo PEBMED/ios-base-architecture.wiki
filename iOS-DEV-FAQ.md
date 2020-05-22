@@ -1,7 +1,7 @@
 DEV FAQ aims to give access to decisions that were taken based on best practices inside the project.
 
 ## Modules
-Underneath is listed all main modules that compose the project.
+Underneath It is listed all main modules that compose the project.
 
 ### DependencyContainer
 
