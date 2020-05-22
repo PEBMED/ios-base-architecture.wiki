@@ -11,29 +11,29 @@ Coordinator is an object that handles navigation flow and shares flow’s handli
 #### Models
 Models are part of MVVM architecture, they represent the actual data and/or information we are dealing with.
 
-### Support
+#### Support
 
-### Utilities
+#### Utilities
 
-### Api
+#### Api
 Api manages the network layer that is required for consumes Services.
 
-### Extension
+#### Extension
 Extension classes used to reduce code inside classes and controllers.
 
-### CustomViews
+#### CustomViews
 Shared views that are used across the project.
 
-### Features
+#### Features
 The functionalities are within features in order to be arranged by domain.
 
 ## Tests
 We are using XCTest framework to write unit tests and KIF Framework to test our UI.
 
-### GHProjectsTests
+#### GHProjectsTests
 Unit tests
 
-### GHProjectsUITests
+#### GHProjectsUITests
 UI tests
 
 ## Code convention
