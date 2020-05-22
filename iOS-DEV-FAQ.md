@@ -3,12 +3,12 @@ DEV FAQ aims to give access to decisions that were taken based on best practices
 ## Modules
 Underneath It is listed all main modules that compose the project.
 
-### DependencyContainer
+#### DependencyContainer
 
-### Coordinator
+#### Coordinator
 Coordinator is an object that handles navigation flow and shares flow’s handling for the next coordinator after switching on the next chain. It means that coordinators should only keep navigation logic between screens.
 
-### Models
+#### Models
 Models are part of MVVM architecture, they represent the actual data and/or information we are dealing with.
 
 ### Support
